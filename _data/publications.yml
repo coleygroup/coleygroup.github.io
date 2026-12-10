@@ -31,6 +31,31 @@
 #     - metabolomics
 #     - data
 
+- title: "SOUR: Scaling Synthetic Data for Small Molecule Structure Elucidation via Train- and Test-Time Guidance"
+  authors: Liu, H., Manjrekar, M., Wang, R., Coley, C.W.
+  journal: arXiv
+  year: 2026
+  url: https://doi.org/10.48550/arXiv.2612.12176
+  preprint: arXiv:2612.12176
+  preprint_url: https://doi.org/10.48550/arXiv.2612.12176
+  preprint_year: 2026
+  preprint_site: arxiv
+  themes:
+    - metabolomics
+
+- title: "Neural Spectral Prediction for Structure Elucidation with Tandem Mass Spectrometry"
+  authors: Wang, R., Manjrekar, M., Mahjour, B., Avila-Pacheco, J., Provenzano, J., Reynolds, E., Lederbauer, M., Mashin, E., Goldman, S., Wang, M., Weng, J.K., Plata, D.L., Clish, C.B., Coley, C.W.
+  journal: Nature Methods
+  year: 2026
+  url: https://doi.org/10.1038/s41592-026-03376-4
+  doi: 10.1038/s41592-026-03376-4
+  preprint: bioRxiv:2025.05.28.656653
+  preprint_url: https://www.biorxiv.org/content/10.1101/2025.05.28.656653v1
+  preprint_site: biorxiv
+  preprint_year: 2025
+  themes:
+    - metabolomics
+
 - title: "Learning organometallic reactivity with a flow matching model for mechanism prediction"
   authors: Wu, E.K., Casetti, N., Sarpong, R., Coley, C.W.
   journal: ChemRxiv
@@ -581,18 +606,6 @@
   doi: 10.1016/j.cell.2025.07.033
   themes:
     - design and optimization
-
-- title: "Neural Spectral Prediction for Structure Elucidation with Tandem Mass Spectrometry"
-  authors: Wang, R., Manjrekar, M., Mahjour, B., Avila-Pacheco, J., Provenzano, J., Reynolds, E., Lederbauer, M., Mashin, E., Goldman, S., Wang, M., Weng, J.K., Plata, D.L., Clish, C.B., Coley, C.W.
-  journal: bioRxiv
-  year: 2025
-  url: https://doi.org/10.1101/2025.05.28.656653
-  preprint: bioRxiv:2025.05.28.656653
-  preprint_url: https://www.biorxiv.org/content/10.1101/2025.05.28.656653v1
-  preprint_site: biorxiv
-  preprint_year: 2025
-  themes:
-    - metabolomics
 
 - title: "Data-Driven Recommendation of Agents, Temperature, and Equivalence Ratios for Organic Synthesis"
   authors: Sun, X., Liu, J., Mahjour, B., Jensen, K.F., Coley, C.W.
