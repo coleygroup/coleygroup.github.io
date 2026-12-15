@@ -31,6 +31,19 @@
 #     - metabolomics
 #     - data
 
+- title: "Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials"
+  authors: Casetti, N., Connor ColeyColey, C.W.
+  journal: arXiv
+  year: 2026
+  url: https://doi.org/10.48550/arXiv.2612.18623
+  preprint: arXiv:2612.18623
+  preprint_url: https://doi.org/10.48550/arXiv.2612.18623
+  preprint_year: 2026
+  preprint_site: arxiv
+  themes:
+    - predictive chemistry
+    - molecular representation
+
 - title: "SOUR: Scaling Synthetic Data for Small Molecule Structure Elucidation via Train- and Test-Time Guidance"
   authors: Liu, H., Manjrekar, M., Wang, R., Coley, C.W.
   journal: arXiv
